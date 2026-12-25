@@ -1,13 +1,5 @@
 {
-  const rows = [
-    ['volume', 411, 38, 'Volume and brightness', 'The keys show in the island instead of a big square in the middle of your work.'],
-    ['airpods', 378, 102, 'Headphones', 'See the battery the moment they connect, the case included.'],
-    ['power', 435, 38, 'Charging', 'Plug in, and a glance tells you it worked.'],
-    ['keyboard', 411, 38, 'Keyboard language', "Shows which one you've switched to, and Caps Lock."],
-  ];
-  document.getElementById('rows').innerHTML = rows.map(([name, w, h, title, text]) =>
-    `<li><div><img src="img/${name}.png" width="${w}" height="${h}" alt="" loading="lazy"></div><p style="margin:0"><strong>${title}</strong><span>${text}</span></p></li>`).join('');
-
+  const base = new URL('.', document.currentScript.src).href;
   const sizes = {
     compact: [343, 38], lyric: [375, 66], music: [433, 276], call: [375, 38], power: [435, 38], volume: [411, 38],
   };
@@ -19,7 +11,7 @@
   const views = {};
   for (const [name, [w, h]] of Object.entries(sizes)) {
     const view = new Image(w, h);
-    view.src = `img/${name}.png`;
+    view.src = `${base}img/${name}.png`;
     view.alt = '';
     view.className = 'view';
     clip.append(view);
@@ -28,13 +20,13 @@
 
   let section = 'eyes', isOpen = false, shown = '';
   const show = () => {
-    const narrow = innerWidth <= 600;
+    const narrow = innerWidth <= 720;
     let name = isOpen ? 'music' : section;
     if (narrow && !isOpen) name = 'eyes';
     const key = name + innerWidth;
     if (key === shown) return;
     shown = key;
-    const [w, h] = sizes[name] ?? [narrow ? 150 : 286, 38];
+    const [w, h] = sizes[name] ?? [narrow ? Math.min(150, innerWidth * 0.4) : 286, 38];
     const k = Math.min(1, (innerWidth - 40) / w);
     island.style.setProperty('--w', `${(w - (name === 'music' ? 22 : 12)) * k}px`);
     island.style.setProperty('--h', `${h * k}px`);
@@ -45,7 +37,7 @@
     }
     eyes.classList.toggle('off', name !== 'eyes');
     island.setAttribute('aria-expanded', isOpen);
-    island.setAttribute('aria-label', isOpen ? 'Close the island' : 'Open the island');
+    island.setAttribute('aria-label', isOpen ? island.dataset.close : island.dataset.open);
   };
   const open = on => { isOpen = on; show(); };
 
@@ -60,6 +52,10 @@
   });
   addEventListener('keydown', e => { if (e.key === 'Escape') open(false); });
   document.addEventListener('pointerdown', e => { if (isOpen && !island.contains(e.target)) open(false); });
+
+  const lang = document.querySelector('.lang');
+  document.addEventListener('pointerdown', e => { if (!lang.contains(e.target)) lang.open = false; });
+  addEventListener('keydown', e => { if (e.key === 'Escape') lang.open = false; });
 
   const sections = [...document.querySelectorAll('[data-island]')];
   const locate = () => {

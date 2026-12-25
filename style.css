@@ -25,6 +25,16 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:.45em}
 .bar a{text-decoration:none;display:flex;align-items:center;height:100%}
 .bar .link{opacity:.85}
 .bar .link:hover{opacity:1}
+.lang{border:0!important;height:100%;position:relative}
+.lang summary{height:100%;padding:0 8px;font-size:13px;font-weight:600;letter-spacing:.02em;align-items:center;gap:5px;border-radius:6px}
+.lang summary::after,.lang[open] summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg;translate:0 -2px}
+.lang div{position:absolute;top:calc(100% + 6px);left:0;min-width:160px;padding:6px;border-radius:14px;background:var(--deep);box-shadow:0 12px 32px rgb(0 0 0/.4)}
+.lang div a{height:42px;padding-inline:14px;border-radius:9px;font-size:16px}
+.lang div a:hover{background:rgb(255 255 255/.12)}
+.lang [aria-current]{color:var(--mint)}
+.langs{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px}
+.langs a{padding-block:8px}
+.langs [aria-current]{color:#fff;text-decoration:none}
 .brand{gap:7px;font-weight:700;text-decoration:none;display:flex;align-items:center}
 .bar .get{height:26px;padding-inline:13px;border-radius:13px;background:#fff;color:#000;font-weight:600;position:relative}
 .bar .get::after{content:"";position:absolute;inset:-9px 0}
@@ -82,6 +92,7 @@ figcaption strong{display:block;font-size:22px;letter-spacing:-.01em}
 #rows{list-style:none;margin:0;padding:0;border-top:1px solid #2f3336}
 #rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:30px;border-bottom:1px solid #2f3336}
 #rows div{background:url(img/wall.jpg) center 30%/cover;border-radius:16px;padding:0 24px 28px;display:grid;justify-items:center;height:132px;align-content:start;overflow:hidden}
+#rows p{margin:0}
 #rows strong{display:block;font-size:22px;letter-spacing:-.01em}
 #rows span{color:#b9bec3}
 .more{margin:44px 0 0;max-width:38em}
@@ -113,16 +124,19 @@ footer.band{padding-block:40px;background:#000;font-size:14px;color:#8b9298}
 footer .brand{color:#fff;margin-bottom:14px}
 footer p{max-width:60em;margin:0}
 
-@media(max-width:900px){
+@media(max-width:1240px){
   .bar .link{display:none}
+}
+@media(max-width:900px){
   .two,.pair,.install ol{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
   body{font-size:17px}
   .bar{padding-inline:12px}
   .bar .brand{font-size:0;gap:0}
+  .bar nav{gap:6px}
   .bar .get{font-size:12px;padding-inline:9px}
-  .island{--w:150px}
+  .island{--w:min(150px,40vw)}
   .screen{padding-inline:5%;border-radius:18px}
   figure .screen{height:auto;padding-bottom:44px}
   #rows li{grid-template-columns:minmax(0,1fr);gap:18px}

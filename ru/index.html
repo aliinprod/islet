@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Islet для Mac</title>
+<meta name="description" content="Islet превращает вырез MacBook в место для музыки, текстов песен, файлов, таймеров и звонков.">
+<meta name="theme-color" content="#06363f">
+<meta property="og:title" content="Islet для Mac">
+<meta property="og:description" content="Музыка, тексты песен, файлы, таймеры и звонки прямо в вырезе MacBook.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aliinprod.github.io/islet/img/share-ru.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aliinprod.github.io/islet/ru/">
+<link rel="alternate" hreflang="en" href="https://aliinprod.github.io/islet/">
+<link rel="alternate" hreflang="uz" href="https://aliinprod.github.io/islet/uz/">
+<link rel="alternate" hreflang="ru" href="https://aliinprod.github.io/islet/ru/">
+<link rel="alternate" hreflang="x-default" href="https://aliinprod.github.io/islet/">
+<meta property="og:url" content="https://aliinprod.github.io/islet/ru/">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="bar">
+  <nav aria-label="Основное">
+    <a class="brand" href="#top"><img src="../img/icon.png" alt="" width="22" height="22">Islet</a>
+    <details class="lang"><summary aria-label="Язык">RU</summary><div><a href="../" lang="en" hreflang="en">English</a><a href="../uz/" lang="uz" hreflang="uz">O‘zbekcha</a><a href="./" aria-current="true" lang="ru" hreflang="ru">Русский</a></div></details>
+    <a class="link" href="#music">Музыка</a>
+    <a class="link" href="#files">Файлы</a>
+    <a class="link" href="#lock">Блокировка</a>
+  </nav>
+  <nav class="end" aria-label="Ещё">
+    <a class="link" href="#privacy">Приватность</a>
+    <a class="link" href="#install">Установка</a>
+    <a class="get" href="../download/Islet-1.3.dmg" download>Скачать</a>
+  </nav>
+</header>
+
+<button class="island" id="island" aria-label="Открыть островок" data-open="Открыть островок" data-close="Закрыть островок" aria-expanded="false">
+  <span class="eyes" aria-hidden="true"><i><b></b></i><i><b></b></i></span>
+</button>
+
+<main id="top">
+  <section class="hero" data-island="eyes">
+    <div class="words">
+      <h1>Вырез ждал именно этого.</h1>
+      <p>На экране MacBook было одно место без дела. Islet поселил там музыку, тексты песен, файлы, таймеры и звонки.</p>
+      <p class="act"><a class="pill" href="../download/Islet-1.3.dmg" download>Скачать для Mac</a></p>
+      <p class="fine">Версия 1.3, 4,3 МБ. Для Mac с чипом Apple и macOS 14 или новее. Приложение на английском.</p>
+      <p class="fine phone">Вы зашли с телефона. Чтобы установить Islet, откройте эту страницу на Mac.</p>
+    </div>
+    <p class="hint"><span class="mouse">Наведите курсор на вырез вверху. На Mac всё работает так же.</span><span class="touch">Нажмите на вырез вверху, чтобы открыть его.</span></p>
+  </section>
+
+  <section class="band music" id="music" data-island="lyric">
+    <div class="wide two">
+      <div>
+        <h2>Каждая песня со своими словами.</h2>
+        <p>Обложка, управление и текст, который загорается вместе с голосом. Нажмите на строку, и песня перейдёт к ней. Даже когда островок закрыт, текущая строка может оставаться под вырезом.</p>
+        <p>Показывает то, что играет сейчас, в приложении или в браузере. Можно выбрать один плеер, и остальные он замечать не будет.</p>
+      </div>
+      <div class="screen"><img src="../img/music.png" width="433" height="276" alt="Открытый островок: обложка, кнопки управления и три строки текста"></div>
+    </div>
+  </section>
+
+  <section class="band files" id="files" data-island="compact">
+    <div class="wide">
+      <h2>Бросьте файл на вырез.</h2>
+      <div class="pair">
+        <figure>
+          <div class="screen"><img src="../img/drop.png" width="393" height="148" alt="Две зоны в островке: слева AirDrop, справа полка"></div>
+          <figcaption><strong>Влево для AirDrop, вправо на полку.</strong> Потяните файл к верху экрана, и островок откроется сам.</figcaption>
+        </figure>
+        <figure>
+          <div class="screen"><img src="../img/shelf.png" width="433" height="164" alt="Полка с тремя файлами и кнопками AirDrop и очистки"></div>
+          <figcaption><strong>Полка всё сохранит.</strong> Когда файл понадобится, перетащите его с полки куда нужно. Новые снимки экрана и загрузки могут попадать сюда сами.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band time" data-island="call">
+    <div class="wide pair">
+      <figure>
+        <div class="screen"><img src="../img/timeropen.png" width="433" height="172" alt="Таймер: осталось 12 минут 40 секунд"></div>
+        <figcaption><h2>Потяните вниз, и таймер готов.</h2>Чем дальше тянете островок, тем больше минут.</figcaption>
+      </figure>
+      <figure>
+        <div class="screen"><img src="../img/callopen.png" width="433" height="122" alt="Звонок FaceTime, его длительность и кнопка микрофона"></div>
+        <figcaption><h2>Микрофон всегда под рукой.</h2>Во время звонка вырез показывает, сколько вы говорите, а рядом кнопка, которая выключает микрофон.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="lock" id="lock" data-island="power">
+    <div class="band"><div class="wide">
+      <h2>Экран блокировки, на который приятно смотреть.</h2>
+      <p>Обложка занимает весь экран, текст песни идёт дальше. Дата, погода и заряд тоже здесь. Нажмите любую клавишу, и появится поле для пароля.</p>
+    </div></div>
+    <img src="../img/lock.jpg" width="2056" height="810" alt="Экран блокировки Mac: размытая обложка, текст песни и небольшой плеер">
+  </section>
+
+  <section class="band small" data-island="volume">
+    <div class="wide">
+      <h2>И приятные мелочи на каждый день.</h2>
+      <ul id="rows">
+        <li><div><img src="../img/volume.png" width="411" height="38" alt="" loading="lazy"></div><p><strong>Громкость и яркость</strong><span>Уровень виден в островке, а не в большом квадрате поверх работы.</span></p></li>
+        <li><div><img src="../img/airpods.png" width="378" height="102" alt="" loading="lazy"></div><p><strong>Наушники</strong><span>Заряд виден сразу при подключении, и у футляра тоже.</span></p></li>
+        <li><div><img src="../img/power.png" width="435" height="38" alt="" loading="lazy"></div><p><strong>Зарядка</strong><span>Подключите питание, и сразу видно, что зарядка пошла.</span></p></li>
+        <li><div><img src="../img/keyboard.png" width="411" height="38" alt="" loading="lazy"></div><p><strong>Язык клавиатуры</strong><span>Показывает, на какой язык вы переключились, и Caps Lock.</span></p></li>
+      </ul>
+      <p class="more">Ещё есть эквалайзер для каждого приложения и лёгкий отклик трекпада, когда островок открывается. А глаза следят за курсором и дремлют, когда тихо. Всё это можно отключить.</p>
+    </div>
+  </section>
+
+  <section class="band privacy" id="privacy" data-island="eyes">
+    <div class="wide two">
+      <div>
+        <h2>Что уходит с вашего Mac.</h2>
+        <p>Без аккаунта и без слежки за тем, как вы пользуетесь приложением. Islet выходит в сеть ради трёх вещей, и все они перечислены здесь.</p>
+      </div>
+      <dl>
+        <dt>Тексты песен</dt><dd>Чтобы найти слова, название, исполнитель, альбом и длительность отправляются на lrclib.net.</dd>
+        <dt>Погода</dt><dd>Open-Meteo.com получает примерное расположение вашего города. Погоду можно отключить.</dd>
+        <dt>Поиск песен</dt><dd>То, что вы вводите в поиск, уходит в Яндекс Музыку. Поиск есть, только если это приложение установлено.</dd>
+        <dt>Звук</dt><dd>Чтобы менять звук приложения, эквалайзер должен его слышать. Ничего не записывается.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band install" id="install" data-island="eyes">
+    <div class="wide">
+      <h2>Как установить Islet</h2>
+      <ol>
+        <li><strong>Скачайте и откройте файл.</strong> Затем перетащите Islet в папку «Программы» (Applications).</li>
+        <li><strong>Откройте Islet один раз.</strong> macOS его остановит: эта версия ещё не прошла нотаризацию Apple. Нажмите «Готово».</li>
+        <li><strong>Разрешите запуск.</strong> В Системных настройках откройте «Конфиденциальность и безопасность», прокрутите вниз и нажмите «Все равно открыть» рядом с Islet.</li>
+      </ol>
+      <p class="act"><a class="pill dark" href="../download/Islet-1.3.dmg" download>Скачать для Mac</a></p>
+      <p class="fine">Разрешайте, только если скачали файл отсюда. Чтобы проверить его, сравните SHA-256:<br><code id="sum">a5ffea99279d89a00dd87803dcaa8546949aa1dbb14e2b48beffe6da6c730099</code></p>
+    </div>
+  </section>
+
+  <section class="band asks" data-island="eyes">
+    <div class="wide">
+      <h2>Вопросы</h2>
+      <details><summary>Заработает ли на моём Mac?</summary><p>Нужен Mac с чипом Apple (M1 или новее) и macOS 14 Sonoma или новее. Islet сделан для MacBook с вырезом. На Mac с Intel он не работает.</p></details>
+      <details><summary>Какие разрешения он просит?</summary><p>Только то, что нужно функции, и при первом её использовании. Клавишам громкости и яркости нужен «Универсальный доступ», эквалайзеру запись системного звука, а чтобы ловить снимки экрана и загрузки, нужен доступ к этим папкам.</p></details>
+      <details><summary>Я открыл приложение, куда оно делось?</summary><p>У него нет значка в Dock и нет окна. Наведите курсор на вырез, чтобы открыть его, а для настроек (Settings) нажмите правой кнопкой.</p></details>
+      <details><summary>Как его удалить?</summary><p>Нажмите на вырез правой кнопкой, выберите Quit Islet, затем перетащите Islet из «Программ» в Корзину. Если вы включали Claude Is Done, сначала отключите его, чтобы убрать его запись из настроек Claude Code.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wide">
+    <a class="brand" href="#top"><img src="../img/icon.png" alt="" width="22" height="22">Islet 1.3</a>
+    <p>На снимках настоящее приложение, но песня выдумана, а файлы взяты для примера. Islet независимое приложение и не связано с Apple. Mac, MacBook, AirDrop, AirPods и FaceTime являются товарными знаками Apple Inc.</p>
+    <p class="langs"><a href="../" lang="en" hreflang="en">English</a><a href="../uz/" lang="uz" hreflang="uz">O‘zbekcha</a><a href="./" aria-current="true" lang="ru" hreflang="ru">Русский</a></p>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

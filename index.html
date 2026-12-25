@@ -14,6 +14,10 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://aliinprod.github.io/islet/">
+<link rel="alternate" hreflang="en" href="https://aliinprod.github.io/islet/">
+<link rel="alternate" hreflang="uz" href="https://aliinprod.github.io/islet/uz/">
+<link rel="alternate" hreflang="ru" href="https://aliinprod.github.io/islet/ru/">
+<link rel="alternate" hreflang="x-default" href="https://aliinprod.github.io/islet/">
 <meta property="og:url" content="https://aliinprod.github.io/islet/">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
@@ -24,6 +28,7 @@
 <header class="bar">
   <nav aria-label="Main">
     <a class="brand" href="#top"><img src="img/icon.png" alt="" width="22" height="22">Islet</a>
+    <details class="lang"><summary aria-label="Language">EN</summary><div><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="uz/" lang="uz" hreflang="uz">O‘zbekcha</a><a href="ru/" lang="ru" hreflang="ru">Русский</a></div></details>
     <a class="link" href="#music">Music</a>
     <a class="link" href="#files">Files</a>
     <a class="link" href="#lock">Lock Screen</a>
@@ -35,7 +40,7 @@
   </nav>
 </header>
 
-<button class="island" id="island" aria-label="Open the island" aria-expanded="false">
+<button class="island" id="island" aria-label="Open the island" data-open="Open the island" data-close="Close the island" aria-expanded="false">
   <span class="eyes" aria-hidden="true"><i><b></b></i><i><b></b></i></span>
 </button>
 
@@ -102,7 +107,12 @@
   <section class="band small" data-island="volume">
     <div class="wide">
       <h2>And the small things, all day.</h2>
-      <ul id="rows"></ul>
+      <ul id="rows">
+        <li><div><img src="img/volume.png" width="411" height="38" alt="" loading="lazy"></div><p><strong>Volume and brightness</strong><span>The keys show in the island instead of a big square in the middle of your work.</span></p></li>
+        <li><div><img src="img/airpods.png" width="378" height="102" alt="" loading="lazy"></div><p><strong>Headphones</strong><span>See the battery the moment they connect, the case included.</span></p></li>
+        <li><div><img src="img/power.png" width="435" height="38" alt="" loading="lazy"></div><p><strong>Charging</strong><span>Plug in, and a glance tells you it worked.</span></p></li>
+        <li><div><img src="img/keyboard.png" width="411" height="38" alt="" loading="lazy"></div><p><strong>Keyboard language</strong><span>Shows which one you've switched to, and Caps Lock.</span></p></li>
+      </ul>
       <p class="more">There's also an equalizer for each app, a gentle tap on the trackpad when the island opens, and a pair of eyes that follow your pointer and nap when it's quiet. Everything can be switched off.</p>
     </div>
   </section>
@@ -150,6 +160,7 @@
   <div class="wide">
     <a class="brand" href="#top"><img src="img/icon.png" alt="" width="22" height="22">Islet 1.3</a>
     <p>Pictures show the real app with a made-up song and sample files. Islet is an independent app and isn't affiliated with Apple. Mac, MacBook, AirDrop, AirPods and FaceTime are trademarks of Apple Inc.</p>
+    <p class="langs"><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="uz/" lang="uz" hreflang="uz">O‘zbekcha</a><a href="ru/" lang="ru" hreflang="ru">Русский</a></p>
   </div>
 </footer>
 
