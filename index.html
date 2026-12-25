@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Islet for Mac</title>
+<meta name="description" content="Islet turns the MacBook notch into a place for your music, lyrics, files, timers and calls.">
+<meta name="theme-color" content="#06363f">
+<meta property="og:title" content="Islet for Mac">
+<meta property="og:description" content="Music, lyrics, files, timers and calls, right in your MacBook's notch.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aliinprod.github.io/islet/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aliinprod.github.io/islet/">
+<meta property="og:url" content="https://aliinprod.github.io/islet/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="22" height="22">Islet</a>
+    <a class="link" href="#music">Music</a>
+    <a class="link" href="#files">Files</a>
+    <a class="link" href="#lock">Lock Screen</a>
+  </nav>
+  <nav class="end" aria-label="More">
+    <a class="link" href="#privacy">Privacy</a>
+    <a class="link" href="#install">Install</a>
+    <a class="get" href="download/Islet-1.3.dmg" download>Download</a>
+  </nav>
+</header>
+
+<button class="island" id="island" aria-label="Open the island" aria-expanded="false">
+  <span class="eyes" aria-hidden="true"><i><b></b></i><i><b></b></i></span>
+</button>
+
+<main id="top">
+  <section class="hero" data-island="eyes">
+    <div class="words">
+      <h1>Your notch has been waiting for this.</h1>
+      <p>Islet puts your music, lyrics, files, timers and calls into the one part of your MacBook's screen that did nothing.</p>
+      <p class="act"><a class="pill" href="download/Islet-1.3.dmg" download>Download for Mac</a></p>
+      <p class="fine">Version 1.3, 4.3 MB. For Macs with Apple silicon and macOS 14 or later.</p>
+      <p class="fine phone">You're on a phone, so open this page on your Mac to install it.</p>
+    </div>
+    <p class="hint"><span class="mouse">Point at the notch above. It's how Islet works on your Mac.</span><span class="touch">Tap the notch above to open it.</span></p>
+  </section>
+
+  <section class="band music" id="music" data-island="lyric">
+    <div class="wide two">
+      <div>
+        <h2>Every song, with its words.</h2>
+        <p>Cover, controls and lyrics that light up as they're sung. Click a line to jump to it. Leave the island closed, and the line being sung can stay in view under the notch.</p>
+        <p>It follows whatever is playing, in an app or in the browser. Or choose one player, and it ignores the rest.</p>
+      </div>
+      <div class="screen"><img src="img/music.png" width="433" height="276" alt="The open island with a cover, playback controls and three lines of lyrics"></div>
+    </div>
+  </section>
+
+  <section class="band files" id="files" data-island="compact">
+    <div class="wide">
+      <h2>Drop a file on the notch.</h2>
+      <div class="pair">
+        <figure>
+          <div class="screen"><img src="img/drop.png" width="393" height="148" alt="Two drop areas in the island: AirDrop on the left, Shelf on the right"></div>
+          <figcaption><strong>Left for AirDrop, right to keep it.</strong> Drag something to the top of the screen and the island opens to meet it.</figcaption>
+        </figure>
+        <figure>
+          <div class="screen"><img src="img/shelf.png" width="433" height="164" alt="The shelf holding three files, with buttons for AirDrop and Clear"></div>
+          <figcaption><strong>The shelf holds on to it.</strong> Drag files out again wherever you need them. New screenshots and downloads can land here by themselves.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band time" data-island="call">
+    <div class="wide pair">
+      <figure>
+        <div class="screen"><img src="img/timeropen.png" width="433" height="172" alt="A timer with 12 minutes and 40 seconds left"></div>
+        <figcaption><h2>Pull down for a timer.</h2>The further you pull the island, the more minutes you get.</figcaption>
+      </figure>
+      <figure>
+        <div class="screen"><img src="img/callopen.png" width="433" height="122" alt="A FaceTime call with its duration and a microphone button"></div>
+        <figcaption><h2>Mute without hunting.</h2>During a call the notch shows how long you've been talking, next to a button for your microphone.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="lock" id="lock" data-island="power">
+    <div class="band"><div class="wide">
+      <h2>A lock screen worth looking at.</h2>
+      <p>The cover fills the display, and the lyrics keep going. The date, weather and battery are there too. Press any key and it makes way for your password.</p>
+    </div></div>
+    <img src="img/lock.jpg" width="2056" height="810" alt="The Mac lock screen filled with a blurred album cover, lyrics and a small player">
+  </section>
+
+  <section class="band small" data-island="volume">
+    <div class="wide">
+      <h2>And the small things, all day.</h2>
+      <ul id="rows"></ul>
+      <p class="more">There's also an equalizer for each app, a gentle tap on the trackpad when the island opens, and a pair of eyes that follow your pointer and nap when it's quiet. Everything can be switched off.</p>
+    </div>
+  </section>
+
+  <section class="band privacy" id="privacy" data-island="eyes">
+    <div class="wide two">
+      <div>
+        <h2>What leaves your Mac.</h2>
+        <p>No account, and no usage tracking. Islet goes online for three things, and you'll find all of them here.</p>
+      </div>
+      <dl>
+        <dt>Lyrics</dt><dd>The song's name, artist, album and length go to lrclib.net to find the words.</dd>
+        <dt>Weather</dt><dd>Open-Meteo.com is told roughly where your city is. You can turn weather off.</dd>
+        <dt>Song search</dt><dd>What you type into the search goes to Yandex Music. It's only there if you use that app.</dd>
+        <dt>Sound</dt><dd>The equalizer has to hear an app to change how it sounds. Nothing is recorded.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band install" id="install" data-island="eyes">
+    <div class="wide">
+      <h2>Install Islet</h2>
+      <ol>
+        <li><strong>Download and open the file.</strong> Then drag Islet onto Applications.</li>
+        <li><strong>Open Islet once.</strong> macOS will stop it, because this version isn't notarized by Apple yet. Click Done.</li>
+        <li><strong>Allow it.</strong> In System Settings, go to Privacy &amp; Security, scroll down and click Open Anyway next to Islet.</li>
+      </ol>
+      <p class="act"><a class="pill dark" href="download/Islet-1.3.dmg" download>Download for Mac</a></p>
+      <p class="fine">Only allow it if you downloaded it from here. To check your copy, compare its SHA-256:<br><code id="sum">a5ffea99279d89a00dd87803dcaa8546949aa1dbb14e2b48beffe6da6c730099</code></p>
+    </div>
+  </section>
+
+  <section class="band asks" data-island="eyes">
+    <div class="wide">
+      <h2>Questions</h2>
+      <details><summary>Will it run on my Mac?</summary><p>You need a Mac with Apple silicon (M1 or later) and macOS 14 Sonoma or newer. Islet is made for MacBooks with a notch. It doesn't run on Intel Macs.</p></details>
+      <details><summary>Which permissions does it ask for?</summary><p>Only what a feature needs, when you first use it. The volume and brightness keys need Accessibility, the equalizer needs System Audio Recording, and catching screenshots or downloads needs access to those folders.</p></details>
+      <details><summary>Where did the app go after I opened it?</summary><p>It has no Dock icon and no window. Point at the notch to open it, and right-click it for Settings.</p></details>
+      <details><summary>How do I remove it?</summary><p>Right-click the notch, choose Quit Islet, then drag Islet from Applications to the Trash. If you turned on Claude Is Done, switch that off first, so its note leaves Claude Code's settings.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wide">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="22" height="22">Islet 1.3</a>
+    <p>Pictures show the real app with a made-up song and sample files. Islet is an independent app and isn't affiliated with Apple. Mac, MacBook, AirDrop, AirPods and FaceTime are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
