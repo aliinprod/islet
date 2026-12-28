@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Islet</title>
+        <item>
+            <title>1.5</title>
+            <pubDate>Mon, 28 Dec 2026 15:06:57 +0500</pubDate>
+            <link>https://aliinprod.github.io/islet/</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Islet now tells you when there's a new version, and installs it when you say so. You can turn this off in Settings.</li>
+<li>On a Mac without a notch, Islet hangs in the menu bar as a small pill.</li>
+<li>Lyrics stay in step when you jump to another place in a song.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/aliinprod/islet/releases/download/v1.5/Islet-1.5.dmg" length="5149637" type="application/octet-stream" sparkle:edSignature="+ytXOg9ZphtIfQ9jULiUOCCD9BBsD1O0u/qIUZYZpC225O+llsti+GkeonW57HjhXMXpFsWn22XnIULpL2naDA=="/>
+        </item>
+    </channel>
+</rss>
