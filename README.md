@@ -8,14 +8,14 @@ The download site for Islet, an app that puts your music, lyrics, files, timers 
 
 ## Download
 
-[Islet-1.5.dmg](https://github.com/aliinprod/islet/releases/download/v1.5/Islet-1.5.dmg) (5.1 MB). It needs a Mac with Apple silicon and macOS 14 or later.
+[Islet-1.6.dmg](https://github.com/aliinprod/islet/releases/download/v1.6/Islet-1.6.dmg) (5.2 MB). It needs a Mac with Apple silicon and macOS 14 or later.
 
 This version isn't notarized by Apple, so macOS stops it the first time. The [install steps](https://aliinprod.github.io/islet/#install) show how to allow it.
 
 SHA-256:
 
 ```
-796c67732047a36d3269bc3afe73298d0bf9de6599875e65909bc3890fff4db1
+6624a2ef1a4bca3f119003b54f343d3f7e3ec3098c8ede5e62cf07324fd759e0
 ```
 
 ## What's in this repository
@@ -28,6 +28,7 @@ Plain HTML, CSS and JavaScript, with no build step. The app is under [Releases](
 | `uz/`, `ru/` | Uzbek and Russian pages |
 | `style.css`, `site.js` | Styles, and the live notch at the top of the page |
 | `img/` | Pictures of the app, with a made-up song and sample files |
+| `admin/` | Usage statistics, for the makers. Needs a password |
 | `appcast.xml` | Tells Islet about new versions |
 
 To see it on your computer, run this in the folder and open `http://localhost:8000`:

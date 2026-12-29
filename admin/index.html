@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'; connect-src https://islet-stats.caywriter-portfolio.workers.dev https://api.github.com http://localhost:8787">
+<title>Islet statistikasi</title>
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main id="door" hidden>
+  <form id="login">
+    <img src="../img/icon.png" alt="" width="56" height="56">
+    <h1>Islet statistikasi</h1>
+    <input type="text" name="username" value="islet-admin" autocomplete="username" hidden>
+    <label>Parol<input id="key" type="password" autocomplete="current-password" required></label>
+    <button class="main">Kirish</button>
+    <p id="wrong" role="alert"></p>
+  </form>
+</main>
+
+<main id="panel" hidden>
+  <header>
+    <h1><img src="../img/icon.png" alt="" width="28" height="28">Islet statistikasi</h1>
+    <button id="leave">Chiqish</button>
+  </header>
+  <div class="filters">
+    <fieldset id="span"><legend>Davr</legend>
+      <label><input type="radio" name="span" value="7"><span>7 kun</span></label>
+      <label><input type="radio" name="span" value="30" checked><span>30 kun</span></label>
+      <label><input type="radio" name="span" value="90"><span>90 kun</span></label>
+    </fieldset>
+    <label class="who">Kim <select id="who"></select></label>
+    <button id="refresh">Yangilash</button>
+    <span id="status" role="status"></span>
+  </div>
+
+  <section class="tiles" id="tiles" aria-label="Asosiy raqamlar"></section>
+  <section class="card"><h2>Nimaga e’tibor berish kerak</h2><ul id="advice"></ul></section>
+  <section class="card"><h2>Kunlik faol odamlar</h2><div id="daily"></div><details><summary>Jadval</summary><div class="scroll" id="dailyTable"></div></details></section>
+  <section class="card"><h2>Qaysi funksiya ishlatiladi</h2><p class="note" id="featureNote"></p><div id="features" class="bars"></div><details><summary>Jadval</summary><div class="scroll" id="featureTable"></div></details></section>
+  <div class="grid">
+    <section class="card"><h2>Versiya</h2><div id="versions" class="bars"></div></section>
+    <section class="card"><h2>macOS</h2><div id="systems" class="bars"></div></section>
+    <section class="card"><h2>Ekran</h2><div id="screens" class="bars"></div></section>
+    <section class="card"><h2>Davlat</h2><div id="countries" class="bars"></div></section>
+  </div>
+  <section class="card"><h2>Sozlamalarda nima yoqilgan</h2><div id="settings" class="bars"></div></section>
+  <section class="card"><h2>Odamlar</h2><p class="note">Islet’da ismini yozganlar o‘z ismi bilan chiqadi. Siz bergan ism undan ustun turadi va faqat shu panelda ko‘rinadi. Ismsiz odam kimligini bilish uchun Settings → General’dagi raqamini solishtiring.</p><div class="scroll" id="people"></div></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
